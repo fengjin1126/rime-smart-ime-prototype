@@ -1,0 +1,21 @@
+patch:
+  engine/processors:
+    - ascii_composer
+    - lua_processor@smart_domain_observer
+    - recognizer
+    - key_binder
+    - speller
+    - punctuator
+    - selector
+    - navigator
+    - express_editor
+  engine/translators:
+    - punct_translator
+    - table_translator@custom_phrase
+    - lua_translator@smart_domain_translator
+    - reverse_lookup_translator
+    - script_translator
+  engine/filters:
+    - simplifier
+    - lua_filter@smart_domain_comment_filter
+    - uniquifier

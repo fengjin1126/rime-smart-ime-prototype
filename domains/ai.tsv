@@ -1,0 +1,22 @@
+# domain	label	text	code	category	weight	trigger
+ai	AI	大语言模型	dayuyanmoxing	term	3	1
+ai	AI	机器学习	jiqixuexi	term	3	1
+ai	AI	深度学习	shenduxuexi	term	3	1
+ai	AI	强化学习	qianghuaxuexi	term	2	1
+ai	AI	扩散模型	kuosanmoxing	term	2	1
+ai	AI	检索增强生成	jiansuozengqiangshengcheng	term	3	0
+ai	AI	上下文窗口	shangxiawenchuangkou	term	2	0
+ai	AI	偏好优化	pianhaoyouhua	term	2	0
+ai	AI	函数调用	hanshudiaoyong	term	2	0
+ai	AI	向量数据库	xiangliangshujuku	term	2	0
+ai	AI	多模态	duomotai	term	2	0
+ai	AI	嵌入向量	qianruxiangliang	term	2	0
+ai	AI	工具调用	gongjudiaoyong	term	2	0
+ai	AI	微调	weitiao	term	2	0
+ai	AI	提示词工程	tishicigongcheng	term	2	0
+ai	AI	智能体	zhinengti	term	2	0
+ai	AI	注意力机制	zhuyilijizhi	term	2	0
+ai	AI	监督微调	jianduweitiao	term	2	0
+ai	AI	蒸馏	zhengliu	term	2	0
+ai	AI	重排序模型	chongpaixumoxing	term	2	0
+ai	AI	长上下文	changshangxiawen	term	2	0

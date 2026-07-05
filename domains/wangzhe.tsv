@@ -1,0 +1,25 @@
+# domain	label	text	code	category	weight	trigger
+wangzhe	王者	王者荣耀	wangzherongyao	game	3	1
+wangzhe	王者	元流之子	yuanliuzhizi	hero	3	1
+wangzhe	王者	姬小满	jixiaoman	hero	3	1
+wangzhe	王者	少司缘	shaosiyuan	hero	3	1
+wangzhe	王者	空空儿	kongkonger	hero	3	1
+wangzhe	王者	发育路	fayulu	lane	2	1
+wangzhe	王者	对抗路	duikanglu	lane	2	1
+wangzhe	王者	打野	daye	lane	2	1
+wangzhe	王者	出装	chuzhuang	play	2	1
+wangzhe	王者	凝冰之息	ningbingzhixi	item	2	0
+wangzhe	王者	影刃	yingren	item	2	0
+wangzhe	王者	暗影战斧	anyingzhanfu	item	2	0
+wangzhe	王者	破晓	poxiao	item	2	0
+wangzhe	王者	辉月	huixue	item	2	0
+wangzhe	王者	斩杀线	zhanshaxian	mechanic	2	0
+wangzhe	王者	转线	zhuanxian	mechanic	2	0
+wangzhe	王者	霸体	bati	mechanic	2	0
+wangzhe	王者	体验服	tiyanfu	patch	2	0
+wangzhe	王者	中路	zhonglu	lane	1	0
+wangzhe	王者	辅助	fuzhu	lane	1	0
+wangzhe	王者	削弱	xueruo	patch	1	0
+wangzhe	王者	增强	zengqiang	patch	1	0
+wangzhe	王者	赛季	saiji	patch	1	0
+wangzhe	王者	重做	chongzuo	patch	1	0

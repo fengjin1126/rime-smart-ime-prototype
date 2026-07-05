@@ -1,0 +1,37 @@
+# Secrets and local environment
+.env
+.env.*
+*.key
+*secret*
+*token*
+
+# Python
+__pycache__/
+*.py[cod]
+.pycache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Generated updater outputs and local snapshots
+updater/sources/*.web.txt
+updater/cache/
+updater/raw/
+updater/tmp/
+
+# Rime runtime/user data; do not copy these into the repo
+*.userdb/
+build/
+installation.yaml
+user.yaml
+*.log
+LOCK
+CURRENT
+MANIFEST-*
+
+# macOS / editor noise
+.DS_Store
+.idea/
+.vscode/

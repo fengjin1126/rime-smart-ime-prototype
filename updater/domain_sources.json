@@ -1,0 +1,65 @@
+{
+  "domains": [
+    {
+      "domain": "wangzhe",
+      "label": "王者",
+      "input_tsv": "domains/wangzhe.tsv",
+      "output_tsv": "domains/wangzhe.tsv",
+      "search_strategy": {
+        "search_hint": "优先发现王者荣耀近期版本、体验服、新英雄、英雄调整、装备调整、玩法机制和社区热词。",
+        "seed_queries": [
+          "王者荣耀 体验服 更新 英雄 装备 调整",
+          "王者荣耀 版本更新 新英雄 装备 调整",
+          "王者荣耀 英雄 调整 出装 机制"
+        ],
+        "preferred_sites": [
+          "pvp.qq.com",
+          "weibo.com",
+          "bilibili.com",
+          "nga.cn",
+          "taptap.cn"
+        ],
+        "blocked_sites": [
+          "apps.microsoft.com"
+        ]
+      },
+      "sources": [
+        "updater/sources/wangzhe.txt",
+        "updater/sources/wangzhe.web.txt"
+      ]
+    },
+    {
+      "domain": "ai",
+      "label": "AI",
+      "input_tsv": "domains/ai.tsv",
+      "output_tsv": "domains/ai.tsv",
+      "search_strategy": {
+        "search_hint": "优先发现大语言模型、智能体、RAG、多模态、长上下文、论文热词、工程框架和模型/数据集名，避免人工、机器这类泛义词。",
+        "seed_queries": [
+          "大语言模型 智能体 RAG 多模态 最新 术语",
+          "AI 论文 热词 智能体 检索增强生成 长上下文",
+          "机器学习 新模型 新方法 术语 arxiv"
+        ],
+        "preferred_sites": [
+          "arxiv.org",
+          "github.com",
+          "huggingface.co",
+          "paperswithcode.com",
+          "openreview.net",
+          "zhihu.com"
+        ],
+        "blocked_sites": [
+          "baike.baidu.com",
+          "hanyuguoxue.com",
+          "hgcha.com",
+          "thetv.jp",
+          "cellphones.com.vn"
+        ]
+      },
+      "sources": [
+        "updater/sources/ai.txt",
+        "updater/sources/ai.web.txt"
+      ]
+    }
+  ]
+}
